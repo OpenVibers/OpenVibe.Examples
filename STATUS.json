@@ -4,7 +4,7 @@
   "code": true,
   "wave": "W20",
   "version": "0.3.0",
-  "contracts": "openvibe-contracts v0.512.0 (mod-manifest example)",
+  "contracts": "openvibe-contracts v0.513.0 (mod-manifest example)",
   "sdk": "openvibe-sdk v0.260.0",
   "shared": "openvibe-shared v4.549.0",
   "deployed": false,
