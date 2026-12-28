@@ -6,7 +6,7 @@
   "version": "0.3.0",
   "contracts": "openvibe-contracts v0.516.0 (mod-manifest example)",
   "sdk": "openvibe-sdk v0.262.0",
-  "shared": "openvibe-shared v4.556.0",
+  "shared": "openvibe-shared v4.558.0",
   "deployed": false,
   "deployment": "none: a repository with CI, not a runtime and not a published package",
   "features": [
